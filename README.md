@@ -163,4 +163,4 @@ A controller disconnect must never abort a running test. The agent:
 
 ## License
 
-TBD.
+[MIT](LICENSE)
